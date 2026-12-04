@@ -2,8 +2,7 @@
 
 # See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning
 
-<!-- Replace 2611.XXXXX below with your official arXiv ID once announced -->
-[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b.svg)](https://arxiv.org/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.05569-b31b1b.svg)](https://arxiv.org/abs/2612.05569)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Code](https://img.shields.io/badge/Code_%26_Data-Coming_Soon-orange.svg)](#release-roadmap)
 [![Models](https://img.shields.io/badge/Checkpoints_(4B_%26_9B)-Coming_Soon-purple.svg)](#release-roadmap)
@@ -72,7 +71,7 @@ Trained on **844 GUI tasks** with executable intermediate and terminal state che
 
 ## Release Roadmap
 
-- [x] **[2026.11]** Release paper and technical appendix on arXiv.
+- [x] **[2026.12]** Release paper and technical appendix on [arXiv](https://arxiv.org/abs/2612.05569).
 - [ ] Release **SPACE** online RL training framework (`verl` integration for progress-anchor credit assignment and online execution-aware action reweighting).
 - [ ] Release the **844-task verifiable GUI RL training suite** across 52 applications with 1,064 executable intermediate state checks.
 - [ ] Release **SPACE-4B** and **SPACE-9B** checkpoints and evaluation scripts across AndroidWorld, MobileWorld, MobileGym, and MobileGym++.
@@ -86,10 +85,13 @@ Trained on **844 GUI tasks** with executable intermediate and terminal state che
 If you find **SPACE** useful in your research, please consider citing our work:
 
 ```bibtex
-@article{liu2026space,
-  title   = {See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning},
-  author  = {Liu, Run and Guo, Jiaxin and Lun, Zhongwang and Dong, Haosen and Yang, Xuyi and Zhang, Chenxu and Wang, KaiKai and Yao, Chen and Hu, Xiaobin},
-  journal = {arXiv preprint},
-  year    = {2026}
+@misc{liu2026seeplanactaligning,
+      title={See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning}, 
+      author={Run Liu and Jiaxin Guo and Zhongwang Lun and Haosen Dong and Xuyi Yang and Chenxu Zhang and KaiKai Wang and Chen Yao and Xiaobin Hu},
+      year={2026},
+      eprint={2612.05569},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.05569}, 
 }
 ```
